@@ -47,9 +47,11 @@ export default function Hero() {
             initial={{ opacity: 0, y: 20 }}
             animate={{ opacity: 1, y: 0 }}
             transition={{ duration: 0.8, delay: 0.2 }}
-            className="text-lg md:text-xl text-gray-600 dark:text-gray-300 mb-8 max-w-2xl"
+            className="text-lg md:text-xl text-gray-600 dark:text-gray-300 mb-8 max-w-2xl break-keep"
           >
-            이 포트폴리오는 claude code 를 이용한 vibe 코딩을 통해 제작하였습니다.
+            웹과 앱을 개발하고 있습니다.
+            <br />
+            최근에는 Claude, ElevenLabs, Tripo 등 다양한 AI를 연동해 3D 모델링과 애니메이션, 게임 같은 콘텐츠 제작을 실험하고 있습니다.
           </motion.p>
 
           <motion.div
